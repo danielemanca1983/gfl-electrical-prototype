@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /
+
+# PROTOTYPE: restrictive on purpose. Remove before an authorised production launch.
+# Do NOT rely on this file to prevent indexing: the page carries <meta name="robots" content="noindex, nofollow">.
+# If the demo is ever public, crawlers must be allowed to fetch the page to see that directive (see docs/production-integration.md).
